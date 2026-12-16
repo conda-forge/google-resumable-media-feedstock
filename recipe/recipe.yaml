@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-resumable-media
-  version: "2.11.0"
+  version: "2.11.1"
 
 package:
   name: google-resumable-media
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: febd83686752799661b4de575f0b993c5c25c349a5362556fc4d7be164056a37
+  sha256: e00ecb2af9297fcd49a5b5fd444130f62b3b239f93ced529d61c0046d022e0af
 
 build:
   number: 0
